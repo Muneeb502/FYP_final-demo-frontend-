@@ -1,0 +1,19 @@
+[project]
+name = "demo-pyapktool-project-2025"
+version = "0.1.0"
+description = "TinyML APK Adware Detection System"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "androguard>=4.1.3",
+    "numpy>=2.4.2",
+    "pandas>=3.0.0",
+    "scikit-learn>=1.8.0",
+    "tensorflow>=2.20.0",
+    "fastapi>=0.115.0",
+    "uvicorn[standard]>=0.34.0",
+    "python-multipart>=0.0.20",
+    "sqlalchemy>=2.0.0",
+    "psycopg2-binary>=2.9.0",
+    "python-dotenv>=1.0.0",
+]
